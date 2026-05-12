@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoice INV-2026-001</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 40px; color:#111; }
+  header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px; }
+  .sender { max-width:60%; }
+  h1 { margin:0; font-size:20px; }
+  .meta { text-align:right; font-size:14px; }
+  table { width:100%; border-collapse:collapse; margin-top:20px; }
+  th, td { padding:8px 10px; border:1px solid #ddd; text-align:left; }
+  th { background:#f5f5f5; }
+  .right { text-align:right; }
+  tfoot td { border:none; padding:6px 10px; }
+  .totals { width:40%; float:right; margin-top:10px; }
+  footer { margin-top:40px; font-size:12px; color:#555; }
+  .bank { margin-top:10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="sender">
+    <h1>BrightWave Design Ltd.</h1>
+    <div>12 Market St<br>New York, NY 10001<br>VAT: US123456789</div>
+  </div>
+  <div class="meta">
+    <strong>Invoice</strong><br>
+    Invoice No.: INV-2026-001<br>
+    Date: 23/04/2026<br>
+    Payment terms: 30 days
+  </div>
+</header>
+
+<section>
+  <strong>Bill to:</strong><br>
+  Oakfield Coffee Co.<br>
+  88 Pine Ave<br>
+  Boston, MA 02110
+</section>
+
+<table>
+  <thead>
+    <tr>
+      <th>Description</th>
+      <th style="width:80px;">Qty</th>
+      <th style="width:120px;">Unit price</th>
+      <th style="width:120px;">Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Logo design</td>
+      <td class="right">1</td>
+      <td class="right">450.00 USD</td>
+      <td class="right">450.00</td>
+    </tr>
+    <tr>
+      <td>Website landing page design</td>
+      <td class="right">1</td>
+      <td class="right">850.00 USD</td>
+      <td class="right">850.00</td>
+    </tr>
+    <tr>
+      <td>Revisions &amp; project management (5 hours)</td>
+      <td class="right">5</td>
+      <td class="right">60.00 USD/hr</td>
+      <td class="right">300.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="totals">
+  <table>
+    <tbody>
+      <tr>
+        <td>Subtotal:</td>
+        <td class="right">1,600.00 USD</td>
+      </tr>
+      <tr>
+        <td>VAT (10%):</td>
+        <td class="right">160.00 USD</td>
+      </tr>
+      <tr>
+        <td><strong>Total due:</strong></td>
+        <td class="right"><strong>1,760.00 USD</strong></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="clear:both;"></div>
+
+<section class="bank">
+  <strong>Bank details</strong><br>
+  First National Bank<br>
+  Account: 123456789<br>
+  IBAN: US00FNBB000123456789
+</section>
+
+<footer>
+  Note: This is a sample invoice — fictitious.<br>
+  Please pay within 30 days.
+</footer>
+</body>
+</html>
+

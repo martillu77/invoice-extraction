@@ -1,0 +1,44 @@
+{
+  "timestamp": "20260512_215737_097221",
+  "raw_input": "```json\n{\n  \"company\": \"TALLERS VALLÈS, S.L.\",\n  \"date\": \"2026-04-24\",\n  \"total\": 1791.30,\n  \"invoice_currency\": \"EUR\",\n  \"items\": [\n    {\n      \"name\": \"Reparació rentadora industrial\",\n      \"unit_price\": 346.70,\n      \"line_total\": 419.51\n    },\n    {\n      \"name\": \"Manteniment preventiu\",\n      \"quantity\": 3,\n      \"unit_price\": 195.40,\n      \"line_total\": 644.82\n    },\n    {\n      \"name\": \"Kit rodaments + corretja\",\n      \"quantity\": 2,\n      \"unit_price\": 97.25,\n      \"line_total\": 235.35\n    },\n    {\n      \"name\": \"Diagnòstic urgent\",\n      \"quantity\": 1,\n      \"unit_price\": 85.00,\n      \"line_total\": 102.85\n    },\n    {\n      \"name\": \"Recàrrec urgència\",\n      \"quantity\": 1,\n      \"unit_price\": 388.78,\n      \"line_total\": 388.78\n    }\n  ]\n}\n```\n",
+  "parsed_output": {
+    "company": "TALLERS VALLÈS, S.L.",
+    "date": "2026-04-24",
+    "total": 1791.3,
+    "invoice_currency": "EUR",
+    "items": [
+      {
+        "name": "Reparació rentadora industrial",
+        "unit_price": 346.7,
+        "line_total": 419.51
+      },
+      {
+        "name": "Manteniment preventiu",
+        "quantity": 3,
+        "unit_price": 195.4,
+        "line_total": 644.82
+      },
+      {
+        "name": "Kit rodaments + corretja",
+        "quantity": 2,
+        "unit_price": 97.25,
+        "line_total": 235.35
+      },
+      {
+        "name": "Diagnòstic urgent",
+        "quantity": 1,
+        "unit_price": 85.0,
+        "line_total": 102.85
+      },
+      {
+        "name": "Recàrrec urgència",
+        "quantity": 1,
+        "unit_price": 388.78,
+        "line_total": 388.78
+      }
+    ]
+  },
+  "issues": [
+    "missing quantity in item 1"
+  ]
+}

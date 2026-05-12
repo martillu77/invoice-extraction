@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoice INV-2026-002</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:40px; color:#111; }
+  header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px; }
+  .sender { max-width:60%; }
+  h1 { margin:0; font-size:20px; }
+  .meta { text-align:right; font-size:14px; }
+  table { width:100%; border-collapse:collapse; margin-top:20px; }
+  th, td { padding:8px 10px; border:1px solid #ddd; text-align:left; }
+  th { background:#f5f5f5; }
+  .right { text-align:right; }
+  .totals { width:40%; float:right; margin-top:10px; }
+  footer { margin-top:40px; font-size:12px; color:#555; }
+  .bank { margin-top:10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="sender">
+    <h1>BrightWave Design Ltd.</h1>
+    <div>12 Market St<br>London, UK W1A 1AA<br>VAT: GB123456789</div>
+  </div>
+  <div class="meta">
+    <strong>Invoice</strong><br>
+    Invoice No.: INV-2026-002<br>
+    Date: 23/04/2026<br>
+    Payment terms: 30 days
+  </div>
+</header>
+
+<section>
+  <strong>Bill to:</strong><br>
+  GreenLeaf Café Ltd.<br>
+  45 High Street<br>
+  Manchester, UK M1 2AB
+</section>
+
+<table>
+  <thead>
+    <tr>
+      <th>Description</th>
+      <th style="width:80px;">Qty</th>
+      <th style="width:120px;">Unit price</th>
+      <th style="width:120px;">Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Brand identity package</td>
+      <td class="right">1</td>
+      <td class="right">£650.00</td>
+      <td class="right">£650.00</td>
+    </tr>
+    <tr>
+      <td>Menu design (print-ready)</td>
+      <td class="right">1</td>
+      <td class="right">£220.00</td>
+      <td class="right">£220.00</td>
+    </tr>
+    <tr>
+      <td>Social media assets (10 items)</td>
+      <td class="right">10</td>
+      <td class="right">£12.00</td>
+      <td class="right">£120.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="totals">
+  <table>
+    <tbody>
+      <tr>
+        <td>Subtotal:</td>
+        <td class="right">£990.00</td>
+      </tr>
+      <tr>
+        <td>VAT (20%):</td>
+        <td class="right">£198.00</td>
+      </tr>
+      <tr>
+        <td><strong>Total due:</strong></td>
+        <td class="right"><strong>£1,188.00</strong></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="clear:both;"></div>
+
+<section class="bank">
+  <strong>Bank details</strong><br>
+  Barclays Bank<br>
+  Sort code: 12-34-56<br>
+  Account: 98765432<br>
+  IBAN: GB00BARC12345698765432
+</section>
+
+<footer>
+  Note: This is a sample invoice — fictitious.<br>
+  Please pay within 30 days.
+</footer>
+</body>
+</html>
+
